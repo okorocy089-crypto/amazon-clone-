@@ -7,9 +7,10 @@
     <img src="{% static 'images/images.png' %}" alt="Amazon" class="logo-img" style="height:46px;width:auto;">  
     </a>
 
-    <form method="get" action="{% url 'search_results' %}" class="search-bar">
+    <form method="get" action="{% url 'search_results' %}" class="search-bar"
+          data-suggestions-url="{% url 'search_suggestions' %}">
       <input type="text" name="q" class="search-input" placeholder="Search Amazon"
-             id="search-input" autocomplete="off">
+             id="search-input" autocomplete="off" aria-expanded="false">
       <button type="submit" class="search-btn" aria-label="Search">→</button>
     </form>
 

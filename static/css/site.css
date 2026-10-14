@@ -63,10 +63,16 @@
   border-radius: 0 999px 999px 0;
   cursor: pointer;
   font-size: 1.1rem;
+  transition: background-color 0.16s ease, transform 0.16s ease;
 }
 
 .search-btn:hover {
   background: var(--color-btn-hover);
+  transform: translateY(-1px);
+}
+
+.search-btn:active {
+  transform: translateY(1px);
 }
 
 /* Cart */
@@ -106,6 +112,12 @@
   padding: 0.25rem;
   display: flex;
   align-items: center;
+  transition: color 0.16s ease, transform 0.16s ease;
+}
+
+.profile-icon-btn:hover {
+  color: var(--color-link);
+  transform: translateY(-1px);
 }
 
 /* Profile dropdown */
@@ -182,6 +194,7 @@
   color: #fff;
   font-size: 0.9rem;
   text-decoration: none;
+  transition: color 0.16s ease, transform 0.16s ease;
 }
 
 .header-bottom a:hover {
@@ -202,10 +215,12 @@
   gap: 0.4rem;
   padding: 0.25rem 0;
   margin-right: 0.5rem;
+  transition: color 0.16s ease, transform 0.16s ease;
 }
 
 .menu-toggle:hover {
   color: var(--color-link);
+  transform: translateY(-1px);
 }
 
 /* ============================================
@@ -239,6 +254,7 @@
   color: var(--color-footer-text);
   font-size: 0.9rem;
   text-decoration: none;
+  transition: color 0.16s ease;
 }
 
 .footer-col a:hover {
@@ -423,11 +439,17 @@
     text-decoration: none;
     font-size: 0.7rem;
     position: relative;
+    transition: color 0.16s ease, transform 0.16s ease;
   }
 
   .bottom-nav-icon-link:hover {
     color: var(--color-link);
     text-decoration: none;
+    transform: translateY(-2px);
+  }
+
+  .bottom-nav-icon-link:active {
+    transform: translateY(1px);
   }
 
   .bottom-nav-icon-link .cart-badge {
